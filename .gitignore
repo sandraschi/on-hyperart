@@ -23,3 +23,7 @@ layout/*.md
 layout/*.docx
 layout/*.pdf
 layout/*.designcraft
+
+# editor and agent backup files
+*.bak-*
+*.bak_*
